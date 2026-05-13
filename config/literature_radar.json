@@ -1,0 +1,171 @@
+{
+  "profile_name": "Gene-environment interaction in respiratory health",
+  "profile_terms": {
+    "core_topic": {
+      "weight": 4.0,
+      "terms": [
+        "gene-environment",
+        "gene environment",
+        "environment interaction",
+        "respiratory health",
+        "asthma",
+        "copd",
+        "lung function",
+        "fev1",
+        "fvc",
+        "airway"
+      ]
+    },
+    "exposure": {
+      "weight": 3.0,
+      "terms": [
+        "air pollution",
+        "pm2.5",
+        "pm 2.5",
+        "no2",
+        "nitrogen dioxide",
+        "diesel exhaust",
+        "wildfire smoke",
+        "wood smoke",
+        "smoke",
+        "allergen",
+        "environmental exposure",
+        "controlled exposure"
+      ]
+    },
+    "genomics": {
+      "weight": 3.0,
+      "terms": [
+        "snp",
+        "snps",
+        "variant",
+        "genetic",
+        "genomic",
+        "gwas",
+        "genome-wide association",
+        "grs",
+        "prs",
+        "polygenic risk score",
+        "polygenic score",
+        "methylation",
+        "transcriptomics",
+        "eqtl",
+        "single-cell",
+        "single cell",
+        "scrna-seq",
+        "snrna-seq",
+        "spatial sequencing"
+      ]
+    },
+    "human_airway_methods": {
+      "weight": 2.0,
+      "terms": [
+        "human airway",
+        "airway epithelial",
+        "nasal epithelial",
+        "bronchial epithelial",
+        "corticosteroid response",
+        "glucocorticoid",
+        "cross-over",
+        "crossover",
+        "controlled exposure",
+        "challenge study"
+      ]
+    }
+  },
+  "boolean_filter": {
+    "require_any_group": {
+      "respiratory": [
+        "asthma",
+        "copd",
+        "lung function",
+        "fev1",
+        "fvc",
+        "airway",
+        "respiratory",
+        "pulmonary"
+      ],
+      "genomics": [
+        "snp",
+        "variant",
+        "genetic",
+        "genomic",
+        "gwas",
+        "grs",
+        "prs",
+        "methylation",
+        "transcriptomic",
+        "scrna",
+        "snrna",
+        "single-cell",
+        "single cell",
+        "spatial sequencing"
+      ]
+    },
+    "prefer_any_group": {
+      "focus_context": [
+        "gene-environment",
+        "gene environment",
+        "environment interaction",
+        "air pollution",
+        "pm2.5",
+        "no2",
+        "diesel",
+        "diesel exhaust",
+        "wildfire",
+        "wildfire smoke",
+        "smoke",
+        "allergen",
+        "environmental exposure",
+        "controlled exposure",
+        "human airway",
+        "airway epithelial",
+        "nasal epithelial",
+        "bronchial epithelial",
+        "corticosteroid response",
+        "glucocorticoid",
+        "methylation",
+        "transcriptomic",
+        "scrna",
+        "snrna",
+        "single-cell",
+        "single cell",
+        "spatial sequencing"
+      ]
+    },
+    "require_prefer_any_group": true,
+    "exclude_if_any": [
+      "cystic fibrosis",
+      "food allergy",
+      "cancer",
+      "tumor",
+      "brain",
+      "transposon",
+      "firefighter",
+      "rheumatoid arthritis",
+      "guillain",
+      "spinal muscular atrophy",
+      "sars-cov-2",
+      "covid",
+      "craniofacial",
+      "mandibular",
+      "high-altitude pulmonary edema",
+      "traditional chinese medicine",
+      "decoction"
+    ]
+  },
+  "pubmed_query": "((asthma[Title/Abstract] OR COPD[Title/Abstract] OR \"lung function\"[Title/Abstract] OR FEV1[Title/Abstract] OR airway[Title/Abstract] OR respiratory[Title/Abstract] OR pulmonary[Title/Abstract]) AND (genetic*[Title/Abstract] OR genomic*[Title/Abstract] OR SNP[Title/Abstract] OR variant*[Title/Abstract] OR GWAS[Title/Abstract] OR \"polygenic\"[Title/Abstract] OR methylation[Title/Abstract] OR transcriptomic*[Title/Abstract] OR \"single-cell\"[Title/Abstract] OR \"single cell\"[Title/Abstract] OR scRNA[Title/Abstract] OR snRNA[Title/Abstract])) OR ((\"air pollution\"[Title/Abstract] OR PM2.5[Title/Abstract] OR NO2[Title/Abstract] OR \"diesel exhaust\"[Title/Abstract] OR \"wildfire smoke\"[Title/Abstract] OR allergen[Title/Abstract]) AND (asthma[Title/Abstract] OR COPD[Title/Abstract] OR airway[Title/Abstract] OR \"lung function\"[Title/Abstract]))",
+  "ranking_weights": {
+    "profile_score": 0.45,
+    "seed_similarity": 0.35,
+    "seed_priority_similarity": 0.10,
+    "feedback_similarity": 0.10
+  },
+  "feedback": {
+    "liked_boost": 0.15,
+    "ignored_penalty": 0.35,
+    "hide_exact_ignored": true
+  },
+  "max_pubmed_results": 150,
+  "report_top_n": 25
+}

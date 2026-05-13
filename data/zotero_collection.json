@@ -1,0 +1,1185 @@
+{
+  "fetched_at": "2026-05-11T17:36:00+00:00",
+  "collection": {
+    "key": "FPN5G836",
+    "version": 12849,
+    "library": {
+      "type": "user",
+      "id": 6902532,
+      "name": "yidanmeng",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/yidanmeng",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/users/6902532/collections/FPN5G836",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/yidanmeng/collections/FPN5G836",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "numCollections": 0,
+      "numItems": 9
+    },
+    "data": {
+      "key": "FPN5G836",
+      "version": 12849,
+      "name": "To read",
+      "parentCollection": false,
+      "relations": {}
+    }
+  },
+  "items": [
+    {
+      "key": "TPSHN97G",
+      "version": 13483,
+      "library": {
+        "type": "user",
+        "id": 6902532,
+        "name": "yidanmeng",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/yidanmeng",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/users/6902532/items/TPSHN97G",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/yidanmeng/items/TPSHN97G",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "https://api.zotero.org/users/6902532/items/FQV8R2CE",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 1189111
+        }
+      },
+      "meta": {
+        "creatorSummary": "Weber et al.",
+        "parsedDate": "2021-09-01",
+        "numChildren": 1
+      },
+      "data": {
+        "key": "TPSHN97G",
+        "version": 13483,
+        "itemType": "journalArticle",
+        "title": "Genetic demultiplexing of pooled single-cell RNA-sequencing samples in cancer facilitates effective experimental design",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Lukas M",
+            "lastName": "Weber"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Ariel A",
+            "lastName": "Hippen"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Peter F",
+            "lastName": "Hickey"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Kristofer C",
+            "lastName": "Berrett"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jason",
+            "lastName": "Gertz"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jennifer Anne",
+            "lastName": "Doherty"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Casey S",
+            "lastName": "Greene"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Stephanie C",
+            "lastName": "Hicks"
+          }
+        ],
+        "abstractNote": "Pooling cells from multiple biological samples prior to library preparation within the same single-cell RNA sequencing experiment provides several advantages, including lower library preparation costs and reduced unwanted technological variation, such as batch effects. Computational demultiplexing tools based on natural genetic variation between individuals provide a simple approach to demultiplex samples, which does not require complex additional experimental procedures. However, to our knowledge these tools have not been evaluated in cancer, where somatic variants, which could differ between cells from the same sample, may obscure the signal in natural genetic variation.Here, we performed in silico benchmark evaluations by combining raw sequencing reads from multiple single-cell samples in high-grade serous ovarian cancer, which has a high copy number burden, and lung adenocarcinoma, which has a high tumor mutational burden. Our results confirm that genetic demultiplexing tools can be effectively deployed on cancer tissue using a pooled experimental design, although high proportions of ambient RNA from cell debris reduce performance.This strategy provides significant cost savings through pooled library preparation. To facilitate similar analyses at the experimental design phase, we provide freely accessible code and a reproducible Snakemake workflow built around the best-performing tools found in our in silico benchmark evaluations, available at https://github.com/lmweber/snp-dmx-cancer.",
+        "publicationTitle": "GigaScience",
+        "publisher": "",
+        "place": "",
+        "date": "2021-09-01",
+        "volume": "10",
+        "issue": "9",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "giab062",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "Gigascience",
+        "DOI": "10.1093/gigascience/giab062",
+        "citationKey": "",
+        "url": "https://doi.org/10.1093/gigascience/giab062",
+        "accessDate": "2026-05-01T17:56:04Z",
+        "PMID": "",
+        "PMCID": "",
+        "ISSN": "2047-217X",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "",
+        "language": "",
+        "libraryCatalog": "Silverchair",
+        "callNumber": "",
+        "rights": "",
+        "extra": "",
+        "tags": [],
+        "collections": [
+          "FPN5G836"
+        ],
+        "relations": {},
+        "dateAdded": "2026-05-01T17:56:04Z",
+        "dateModified": "2026-05-01T17:56:06Z"
+      }
+    },
+    {
+      "key": "DXZMYWPB",
+      "version": 13469,
+      "library": {
+        "type": "user",
+        "id": 6902532,
+        "name": "yidanmeng",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/yidanmeng",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/users/6902532/items/DXZMYWPB",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/yidanmeng/items/DXZMYWPB",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "https://api.zotero.org/users/6902532/items/GCXVBAWY",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 722198
+        }
+      },
+      "meta": {
+        "creatorSummary": "Qualter et al.",
+        "parsedDate": "2014-08",
+        "numChildren": 2
+      },
+      "data": {
+        "key": "DXZMYWPB",
+        "version": 13469,
+        "itemType": "journalArticle",
+        "title": "A Comparison of Bronchoalveolar Lavage versus Lung Biopsy in Pediatric Recipients after Stem Cell Transplantation",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Erin",
+            "lastName": "Qualter"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Prakash",
+            "lastName": "Satwani"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Angela",
+            "lastName": "Ricci"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Zhezhen",
+            "lastName": "Jin"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Mark B.",
+            "lastName": "Geyer"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Bachir",
+            "lastName": "Alobeid"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Kavita",
+            "lastName": "Radhakrishnan"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Michael",
+            "lastName": "Bye"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "William",
+            "lastName": "Middlesworth"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Phyllis",
+            "lastName": "Della-Letta"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Gerald",
+            "lastName": "Behr"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Miguel",
+            "lastName": "Muniz"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Carmella",
+            "lastName": "van de Ven"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Lauren",
+            "lastName": "Harrison"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Erin",
+            "lastName": "Morris"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Mitchell S.",
+            "lastName": "Cairo"
+          }
+        ],
+        "abstractNote": "Bronchoalveolar lavage (BAL) has been a useful initial diagnostic tool in the evaluation of pulmonary complications after hematopoietic stem cell transplantation (HSCT); however, the diagnostic sensitivity, prevalence, and outcome after BAL versus lung biopsy (LB) in pediatric HSCT patients remains to be determined. We reviewed 193 pediatric HSCT recipients who underwent a total of 235 HSCTs. Sixty-five patients (34%) underwent a total of 101 BALs for fever, respiratory distress, and/or pulmonary infiltrates on chest radiograph and/or computed tomography scan. The 1-year probability of undergoing BAL was 43.0% after allogeneic stem cell transplantation (alloSCT) and 8.5% after autologous stem cell transplantation (autoSCT) (P =.001). Sixteen of the 193 patients (8%) patients underwent 19 LBs. The probability of undergoing LB at 1 year after HSCT was 9.3%. No grade III or IV adverse events related to either procedure were observed. Of the 101 BALs performed, 40% (n = 40) were diagnostic, with a majority revealing a bacterial pathogen. Among the 19 LBs performed, 94% identified an etiology. In multivariate analysis, myeloablative conditioning alloSCT conferred the highest risk of requiring a BAL (hazard ratio [HR],8.5; P = .0002). The probability of 2-year overall survival was 20.2% in patients who underwent BAL, 17.5% for patients who underwent biopsy, and 67.4% for patients who had neither procedure. In multivariate analysis, only the requirement of a BAL was independently associated with an increased risk of mortality (HR, 2.96; P < .0001). In summary, in this cohort of pediatric HSCT recipients, BAL and LB were used in approximately 35% and 8% of pediatric HSCTs with diagnostic yields of approximately 40% and 94%, respectively, and were both associated with poor long-term outcomes.",
+        "publicationTitle": "Biology of blood and marrow transplantation : journal of the American Society for Blood and Marrow Transplantation",
+        "publisher": "",
+        "place": "",
+        "date": "2014-8",
+        "volume": "20",
+        "issue": "8",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "1229-1237",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "Biol Blood Marrow Transplant",
+        "DOI": "10.1016/j.bbmt.2014.04.019",
+        "citationKey": "",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4099252/",
+        "accessDate": "2026-03-30T06:35:03Z",
+        "PMID": "24769329",
+        "PMCID": "PMC4099252",
+        "ISSN": "1083-8791",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "",
+        "language": "",
+        "libraryCatalog": "PubMed Central",
+        "callNumber": "",
+        "rights": "",
+        "extra": "",
+        "tags": [],
+        "collections": [
+          "FPN5G836"
+        ],
+        "relations": {},
+        "dateAdded": "2026-03-30T06:35:03Z",
+        "dateModified": "2026-03-30T06:35:16Z"
+      }
+    },
+    {
+      "key": "GMMX3V8J",
+      "version": 13003,
+      "library": {
+        "type": "user",
+        "id": 6902532,
+        "name": "yidanmeng",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/yidanmeng",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/users/6902532/items/GMMX3V8J",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/yidanmeng/items/GMMX3V8J",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "https://api.zotero.org/users/6902532/items/4VJJTPLU",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 443370
+        }
+      },
+      "meta": {
+        "creatorSummary": "Zhang et al.",
+        "parsedDate": "2025-03-04",
+        "numChildren": 2
+      },
+      "data": {
+        "key": "GMMX3V8J",
+        "version": 13003,
+        "itemType": "journalArticle",
+        "title": "Polygenic Risk Score Added to Conventional Case Finding to Identify Undiagnosed Chronic Obstructive Pulmonary Disease",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Jingzhou",
+            "lastName": "Zhang"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Brian D.",
+            "lastName": "Hobbs"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Edwin K.",
+            "lastName": "Silverman"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "David",
+            "lastName": "Sparrow"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Victor E.",
+            "lastName": "Ortega"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Hanfei",
+            "lastName": "Xu"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Chengyue",
+            "lastName": "Zhang"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Josée",
+            "lastName": "Dupuis"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Allan J.",
+            "lastName": "Walkey"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "George T.",
+            "lastName": "O’Connor"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Michael H.",
+            "lastName": "Cho"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Matthew",
+            "lastName": "Moll"
+          }
+        ],
+        "abstractNote": "Chronic obstructive pulmonary disease (COPD) is often undiagnosed. Although genetic risk plays a significant role in COPD susceptibility, its utility in guiding spirometry testing and identifying undiagnosed cases is unclear.To determine whether a COPD polygenic risk score (PRS) enhances the identification of undiagnosed COPD beyond a case-finding questionnaire (eg, the Lung Function Questionnaire) using conventional risk factors and respiratory symptoms.This cross-sectional analysis of participants 35 years or older who reported no history of physician-diagnosed COPD was conducted using data from 2 observational studies: the community-based Framingham Heart Study (FHS) and the COPD-enriched Genetic Epidemiology of COPD (COPDGene) study.Modified Lung Function Questionnaire (mLFQ) scores and COPD PRS.The primary outcome was spirometry-defined moderate to severe COPD (forced expiratory volume in the first second of expiration/forced vital capacity [FEV1/FVC] &lt;0.7 and FEV1 [percent predicted] &lt;80%). The performance of logistic models was assessed using the PRS, mLFQ score, and PRS plus mLFQ score for predicting spirometry-defined COPD.Among 3385 FHS participants (median age, 52.0 years; 45.9% male) and 4095 COPDGene participants (median age, 56.8 years; 55.5% male) who reported no history of COPD, 160 (4.7%) FHS and 775 (18.9%) COPDGene participants had spirometry-defined COPD. Adding the PRS to the mLFQ score significantly improved the area under the curve from 0.78 to 0.84 (P &lt; .001) in FHS, 0.69 to 0.72 (P = .04) in COPDGene non-Hispanic African American, and 0.75 to 0.78 (P &lt; .001) in COPDGene non-Hispanic White participants. At a risk threshold for spirometry referral of 10%, the addition of the PRS to the mLFQ score correctly reclassified 13.8% (95% CI, 6.6%-21.0%) of COPD cases in FHS, but not in COPDGene.A COPD PRS enhances the identification of undiagnosed COPD beyond a conventional case-finding approach in the general population. Further research is needed to assess its impact on COPD diagnosis and outcomes.",
+        "publicationTitle": "JAMA",
+        "publisher": "",
+        "place": "",
+        "date": "2025-03-04",
+        "volume": "333",
+        "issue": "9",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "784-792",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "JAMA",
+        "DOI": "10.1001/jama.2024.24212",
+        "citationKey": "",
+        "url": "https://doi.org/10.1001/jama.2024.24212",
+        "accessDate": "2026-02-09T19:04:31Z",
+        "PMID": "",
+        "PMCID": "",
+        "ISSN": "0098-7484",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "",
+        "language": "",
+        "libraryCatalog": "Silverchair",
+        "callNumber": "",
+        "rights": "",
+        "extra": "",
+        "tags": [],
+        "collections": [
+          "FPN5G836",
+          "JMG6TBHG"
+        ],
+        "relations": {},
+        "dateAdded": "2026-02-09T19:04:31Z",
+        "dateModified": "2026-02-09T19:04:34Z"
+      }
+    },
+    {
+      "key": "L9P3JF69",
+      "version": 12978,
+      "library": {
+        "type": "user",
+        "id": 6902532,
+        "name": "yidanmeng",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/yidanmeng",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/users/6902532/items/L9P3JF69",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/yidanmeng/items/L9P3JF69",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "https://api.zotero.org/users/6902532/items/HQ27D6PK",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 3292670
+        }
+      },
+      "meta": {
+        "creatorSummary": "Kuchenbaecker and Navoly",
+        "parsedDate": "2026-01-06",
+        "numChildren": 1
+      },
+      "data": {
+        "key": "L9P3JF69",
+        "version": 12978,
+        "itemType": "journalArticle",
+        "title": "Ancestral diversity in complex disease genetics: from discovery to translation",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Karoline",
+            "lastName": "Kuchenbaecker"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Georgina",
+            "lastName": "Navoly"
+          }
+        ],
+        "abstractNote": "The expansion of ancestrally diverse genetic cohorts has altered the landscape of complex disease genetics. Differences in linkage disequilibrium across populations have improved fine-mapping and the identification of target genes — key steps for translating findings from genome-wide association studies into biological understanding. Whilst there is widespread sharing of genetic architecture across ancestries, loci that display heterogeneity in causal genetic effects across populations can offer unique biological insights. Here, we review how ancestral and global diversity shape genetic discoveries. As we advance towards global precision medicine, integrating genomic data with diverse environmental and social factors will be crucial to account for population-specific contexts that can influence disease risk or treatment response.",
+        "publicationTitle": "Nature Reviews Genetics",
+        "publisher": "Nature Publishing Group",
+        "place": "",
+        "date": "2026-01-06",
+        "volume": "",
+        "issue": "",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "1-15",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "Nat Rev Genet",
+        "DOI": "10.1038/s41576-025-00921-3",
+        "citationKey": "",
+        "url": "https://www.nature.com/articles/s41576-025-00921-3",
+        "accessDate": "2026-02-09T18:52:11Z",
+        "PMID": "",
+        "PMCID": "",
+        "ISSN": "1471-0064",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "Ancestral diversity in complex disease genetics",
+        "language": "en",
+        "libraryCatalog": "www.nature.com",
+        "callNumber": "",
+        "rights": "2026 Springer Nature Limited",
+        "extra": "",
+        "tags": [
+          {
+            "tag": "Genetic variation",
+            "type": 1
+          },
+          {
+            "tag": "Genome-wide association studies",
+            "type": 1
+          }
+        ],
+        "collections": [
+          "FPN5G836"
+        ],
+        "relations": {},
+        "dateAdded": "2026-02-09T18:52:11Z",
+        "dateModified": "2026-02-09T18:52:13Z"
+      }
+    },
+    {
+      "key": "DZZMK29S",
+      "version": 12975,
+      "library": {
+        "type": "user",
+        "id": 6902532,
+        "name": "yidanmeng",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/yidanmeng",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/users/6902532/items/DZZMK29S",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/yidanmeng/items/DZZMK29S",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "https://api.zotero.org/users/6902532/items/5F6RS55A",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 3822737
+        }
+      },
+      "meta": {
+        "creatorSummary": "Kullo",
+        "parsedDate": "2025-10-10",
+        "numChildren": 1
+      },
+      "data": {
+        "key": "DZZMK29S",
+        "version": 12975,
+        "itemType": "journalArticle",
+        "title": "Clinical use of polygenic risk scores: current status, barriers and future directions",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Iftikhar J.",
+            "lastName": "Kullo"
+          }
+        ],
+        "abstractNote": "Genome-wide association studies have identified thousands of single-nucleotide variants that are associated with complex traits, including cardiometabolic diseases, cancers and neurological disorders. Polygenic risk scores (PRSs), which aggregate the effects of these variants, can help to identify individuals who are at increased risk of developing such diseases. As PRSs are typically only weakly associated with conventional risk factors for these diseases, they have incremental predictive value and are beginning to be incorporated into clinical practice to guide early detection and preventive strategies. However, challenges to their use — such as suboptimal precision, poor transferability across diverse populations and low familiarity among patients and providers with the concept of polygenic risk — must be addressed before their broader clinical adoption. This Review explores the current state of the field, highlights key challenges and outlines future directions for the use of PRSs to improve risk prediction and to advance personalized prevention in clinical care.",
+        "publicationTitle": "Nature Reviews Genetics",
+        "publisher": "Nature Publishing Group",
+        "place": "",
+        "date": "2025-10-10",
+        "volume": "",
+        "issue": "",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "1-18",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "Nat Rev Genet",
+        "DOI": "10.1038/s41576-025-00900-8",
+        "citationKey": "",
+        "url": "https://www.nature.com/articles/s41576-025-00900-8",
+        "accessDate": "2026-02-09T18:51:10Z",
+        "PMID": "",
+        "PMCID": "",
+        "ISSN": "1471-0064",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "Clinical use of polygenic risk scores",
+        "language": "en",
+        "libraryCatalog": "www.nature.com",
+        "callNumber": "",
+        "rights": "2025 Springer Nature Limited",
+        "extra": "",
+        "tags": [
+          {
+            "tag": "Disease genetics",
+            "type": 1
+          },
+          {
+            "tag": "Genetic variation",
+            "type": 1
+          },
+          {
+            "tag": "Genome-wide association studies",
+            "type": 1
+          }
+        ],
+        "collections": [
+          "FPN5G836"
+        ],
+        "relations": {},
+        "dateAdded": "2026-02-09T18:51:10Z",
+        "dateModified": "2026-02-09T18:51:10Z"
+      }
+    },
+    {
+      "key": "B6MI6UC4",
+      "version": 12971,
+      "library": {
+        "type": "user",
+        "id": 6902532,
+        "name": "yidanmeng",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/yidanmeng",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/users/6902532/items/B6MI6UC4",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/yidanmeng/items/B6MI6UC4",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "https://api.zotero.org/users/6902532/items/HAPAKUJ9",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 364038
+        }
+      },
+      "meta": {
+        "creatorSummary": "Kullo et al.",
+        "parsedDate": "2022-09",
+        "numChildren": 2
+      },
+      "data": {
+        "key": "B6MI6UC4",
+        "version": 12971,
+        "itemType": "journalArticle",
+        "title": "Polygenic scores in biomedical research",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Iftikhar J.",
+            "lastName": "Kullo"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Cathryn M.",
+            "lastName": "Lewis"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Michael",
+            "lastName": "Inouye"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Alicia R.",
+            "lastName": "Martin"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Samuli",
+            "lastName": "Ripatti"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Nilanjan",
+            "lastName": "Chatterjee"
+          }
+        ],
+        "abstractNote": "Public health strategies aimed at disease prevention or early detection and intervention have the potential to advance human health worldwide. However, their success depends on the identification of risk factors that underlie disease burden in the general population. Genome-wide association studies (GWAS) have implicated thousands of single-nucleotide polymorphisms (SNPs) in common complex diseases or traits. By calculating a weighted sum of the number of trait-associated alleles harboured by an individual, a polygenic score (PGS), also called a polygenic risk score (PRS), can be constructed that reflects an individual’s estimated genetic predisposition for a given phenotype. Here, we ask six experts to give their opinions on the utility of these probabilistic tools, their strengths and limitations, and the remaining barriers that need to be overcome for their equitable use.",
+        "publicationTitle": "Nature reviews. Genetics",
+        "publisher": "",
+        "place": "",
+        "date": "2022-9",
+        "volume": "23",
+        "issue": "9",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "524-532",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "Nat Rev Genet",
+        "DOI": "10.1038/s41576-022-00470-z",
+        "citationKey": "",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9391275/",
+        "accessDate": "2026-02-09T18:50:16Z",
+        "PMID": "35354965",
+        "PMCID": "PMC9391275",
+        "ISSN": "1471-0056",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "",
+        "language": "",
+        "libraryCatalog": "PubMed Central",
+        "callNumber": "",
+        "rights": "",
+        "extra": "",
+        "tags": [],
+        "collections": [
+          "FPN5G836"
+        ],
+        "relations": {},
+        "dateAdded": "2026-02-09T18:50:16Z",
+        "dateModified": "2026-02-09T18:50:16Z"
+      }
+    },
+    {
+      "key": "QLI4TEQH",
+      "version": 12965,
+      "library": {
+        "type": "user",
+        "id": 6902532,
+        "name": "yidanmeng",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/yidanmeng",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/users/6902532/items/QLI4TEQH",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/yidanmeng/items/QLI4TEQH",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "https://api.zotero.org/users/6902532/items/VQU23WXM",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 1086369
+        }
+      },
+      "meta": {
+        "numChildren": 1
+      },
+      "data": {
+        "key": "QLI4TEQH",
+        "version": 12965,
+        "itemType": "webpage",
+        "title": "Promoting equity in polygenic risk assessment through global collaboration | Nature Genetics",
+        "creators": [],
+        "abstractNote": "",
+        "websiteTitle": "",
+        "websiteType": "",
+        "date": "",
+        "publisher": "",
+        "place": "",
+        "DOI": "",
+        "citationKey": "",
+        "url": "https://www.nature.com/articles/s41588-024-01843-2",
+        "accessDate": "2026-02-09T18:48:18Z",
+        "shortTitle": "",
+        "language": "",
+        "rights": "",
+        "extra": "",
+        "tags": [],
+        "collections": [
+          "FPN5G836",
+          "JMG6TBHG"
+        ],
+        "relations": {},
+        "dateAdded": "2026-02-09T18:48:18Z",
+        "dateModified": "2026-02-09T18:48:25Z"
+      }
+    },
+    {
+      "key": "GR9PTKG8",
+      "version": 12855,
+      "library": {
+        "type": "user",
+        "id": 6902532,
+        "name": "yidanmeng",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/yidanmeng",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/users/6902532/items/GR9PTKG8",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/yidanmeng/items/GR9PTKG8",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "https://api.zotero.org/users/6902532/items/6M9WD8XV",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 2352263
+        }
+      },
+      "meta": {
+        "creatorSummary": "Liu et al.",
+        "parsedDate": "2025-11-17",
+        "numChildren": 1
+      },
+      "data": {
+        "key": "GR9PTKG8",
+        "version": 12855,
+        "itemType": "journalArticle",
+        "title": "Evaluating urinary metabolic profiles with wildland-urban-interface (wui) fire exposure among male firefighters: a comparison with municipal structure fires (msf)",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Tuo",
+            "lastName": "Liu"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Melissa A.",
+            "lastName": "Furlong"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Justin M.",
+            "lastName": "Snider"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Shawn",
+            "lastName": "Beitel"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Catherine E.",
+            "lastName": "Mullins"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Douglas I.",
+            "lastName": "Walker"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jaclyn M.",
+            "lastName": "Goodrich"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Derek J.",
+            "lastName": "Urwin"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jamie",
+            "lastName": "Gabriel"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jeff",
+            "lastName": "Hughes"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "John J.",
+            "lastName": "Gulotta"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Miriam M.",
+            "lastName": "Calkins"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Yiwen",
+            "lastName": "Liu"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Frank A.",
+            "lastName": "von Hippel"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Paloma",
+            "lastName": "Beamer"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jefferey L.",
+            "lastName": "Burgess"
+          }
+        ],
+        "abstractNote": "Firefighters have frequent exposure to carcinogens and an increased risk of cancer. Wildland-urban interface (WUI) fires, which involve both structures and undeveloped wildland fuels, pose unique challenges to the health of firefighters. However, the extent of health risks associated with these fires remains underexplored.",
+        "publicationTitle": "Environmental Health",
+        "publisher": "",
+        "place": "",
+        "date": "2025-11-17",
+        "volume": "24",
+        "issue": "1",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "88",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "Environ Health",
+        "DOI": "10.1186/s12940-025-01239-7",
+        "citationKey": "",
+        "url": "https://doi.org/10.1186/s12940-025-01239-7",
+        "accessDate": "2025-12-19T22:38:19Z",
+        "PMID": "",
+        "PMCID": "",
+        "ISSN": "1476-069X",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "Evaluating urinary metabolic profiles with wildland-urban-interface (wui) fire exposure among male firefighters",
+        "language": "en",
+        "libraryCatalog": "Springer Link",
+        "callNumber": "",
+        "rights": "",
+        "extra": "",
+        "tags": [
+          {
+            "tag": "Firefighters",
+            "type": 1
+          },
+          {
+            "tag": "Health risk",
+            "type": 1
+          },
+          {
+            "tag": "Urinary metabolomics",
+            "type": 1
+          },
+          {
+            "tag": "WUI fires",
+            "type": 1
+          }
+        ],
+        "collections": [
+          "FPN5G836"
+        ],
+        "relations": {},
+        "dateAdded": "2025-12-19T22:38:20Z",
+        "dateModified": "2025-12-19T22:38:25Z"
+      }
+    },
+    {
+      "key": "EP2KQWK2",
+      "version": 13245,
+      "library": {
+        "type": "user",
+        "id": 6902532,
+        "name": "yidanmeng",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/yidanmeng",
+            "type": "text/html"
+          }
+        }
+      },
+      "links": {
+        "self": {
+          "href": "https://api.zotero.org/users/6902532/items/EP2KQWK2",
+          "type": "application/json"
+        },
+        "alternate": {
+          "href": "https://www.zotero.org/yidanmeng/items/EP2KQWK2",
+          "type": "text/html"
+        },
+        "attachment": {
+          "href": "https://api.zotero.org/users/6902532/items/S5B7FBBJ",
+          "type": "application/json",
+          "attachmentType": "application/pdf",
+          "attachmentSize": 1464165
+        }
+      },
+      "meta": {
+        "creatorSummary": "Izydorczyk et al.",
+        "parsedDate": "2025-11-20",
+        "numChildren": 1
+      },
+      "data": {
+        "key": "EP2KQWK2",
+        "version": 13245,
+        "itemType": "journalArticle",
+        "title": "Single cell long read whole genome sequencing reveals somatic transposon activity in human brain",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Michal B.",
+            "lastName": "Izydorczyk"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Ester",
+            "lastName": "Kalef-Ezra"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Dominic W.",
+            "lastName": "Horner"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Xinchang",
+            "lastName": "Zheng"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Nadine",
+            "lastName": "Holmes"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Marco",
+            "lastName": "Toffoli"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Zeliha",
+            "lastName": "Sahin"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Yi",
+            "lastName": "Han"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Heer H.",
+            "lastName": "Mehta"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Sonja W.",
+            "lastName": "Scholz"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Clifton L.",
+            "lastName": "Dalgard"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Donna M.",
+            "lastName": "Muzny"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Adam",
+            "lastName": "Ameur"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Fritz J.",
+            "lastName": "Sedlazeck"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Christos",
+            "lastName": "Proukakis"
+          }
+        ],
+        "abstractNote": "The advent of single cell DNA sequencing revealed astonishing dynamics of genomic variability, but failed at characterizing smaller to mid size variants that on the germline level have a profound impact. In this work we discover previously uncharacterized genomic dynamics in 18 cells from three human brains utilizing single cell long-read whole genome sequencing. This provides key insights into the dynamic of the genomes of individual cells and further highlights brain specific activity of transposable elements, but requires validation in larger studies.",
+        "publicationTitle": "Communications Biology",
+        "publisher": "Nature Publishing Group",
+        "place": "",
+        "date": "2025-11-20",
+        "volume": "8",
+        "issue": "1",
+        "section": "",
+        "partNumber": "",
+        "partTitle": "",
+        "pages": "1627",
+        "series": "",
+        "seriesTitle": "",
+        "seriesText": "",
+        "journalAbbreviation": "Commun Biol",
+        "DOI": "10.1038/s42003-025-08805-2",
+        "citationKey": "",
+        "url": "https://www.nature.com/articles/s42003-025-08805-2",
+        "accessDate": "2025-12-19T22:30:27Z",
+        "PMID": "",
+        "PMCID": "",
+        "ISSN": "2399-3642",
+        "archive": "",
+        "archiveLocation": "",
+        "shortTitle": "",
+        "language": "en",
+        "libraryCatalog": "www.nature.com",
+        "callNumber": "",
+        "rights": "2025 The Author(s)",
+        "extra": "",
+        "tags": [
+          {
+            "tag": "DNA sequencing",
+            "type": 1
+          },
+          {
+            "tag": "Genome informatics",
+            "type": 1
+          },
+          {
+            "tag": "Movement disorders",
+            "type": 1
+          }
+        ],
+        "collections": [
+          "FPN5G836"
+        ],
+        "relations": {},
+        "dateAdded": "2025-12-19T22:30:27Z",
+        "dateModified": "2025-12-19T22:30:27Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Asthma genetics, lung function, and air pollution",
+  "pubmed_query": "((asthma[Title/Abstract] OR \"lung function\"[Title/Abstract] OR FEV1[Title/Abstract]) AND (genetic*[Title/Abstract] OR genomic*[Title/Abstract] OR GWAS[Title/Abstract] OR \"polygenic risk\"[Title/Abstract] OR eQTL[Title/Abstract] OR \"regulatory variant*\"[Title/Abstract]) AND (\"air pollution\"[Title/Abstract] OR pollution[Title/Abstract] OR PM2.5[Title/Abstract] OR wildfire[Title/Abstract] OR smoke[Title/Abstract] OR \"environment interaction\"[Title/Abstract] OR ancestry[Title/Abstract] OR African[Title/Abstract]))",
+  "high_impact_journals": [
+    "American Journal of Respiratory and Critical Care Medicine",
+    "Annals of Internal Medicine",
+    "BMJ",
+    "Cell",
+    "Cell Genomics",
+    "Environmental Health Perspectives",
+    "European Respiratory Journal",
+    "Genome Medicine",
+    "JAMA",
+    "JAMA Network Open",
+    "Journal of Allergy and Clinical Immunology",
+    "Journal of Allergy and Clinical Immunology: In Practice",
+    "Lancet",
+    "Lancet Respiratory Medicine",
+    "Nature",
+    "Nature Communications",
+    "Nature Genetics",
+    "Nature Medicine",
+    "Nature Reviews Genetics",
+    "New England Journal of Medicine",
+    "PLOS Genetics",
+    "PNAS",
+    "Science",
+    "Science Translational Medicine"
+  ]
+}
