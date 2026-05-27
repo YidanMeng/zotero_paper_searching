@@ -38,6 +38,7 @@ OUTPUT_DIR = ROOT / "outputs"
 REPORT_DIR = ROOT / "reports"
 NCBI_BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 TOKEN_RE = re.compile(r"[a-z0-9][a-z0-9.+-]*", re.IGNORECASE)
+REPORT_IDENTIFIER_RE = re.compile(r"^- (PMID|DOI):\s*(.+?)\s*$")
 
 
 def read_json(path: Path) -> dict[str, Any]:
@@ -321,6 +322,39 @@ def article_identifier(article: dict[str, Any]) -> list[str]:
     ]
 
 
+def normalized_identifiers(*values: Any) -> set[str]:
+    return {str(value).strip().casefold() for value in values if str(value).strip()}
+
+
+def latest_prior_markdown_report(today: date) -> Path | None:
+    candidates = sorted(REPORT_DIR.glob("literature_radar_*.md"))
+    prior = [path for path in candidates if path.stem != f"literature_radar_{today.isoformat()}"]
+    return prior[-1] if prior else None
+
+
+def previous_result_identifiers(today: date, results_path: Path) -> set[str]:
+    identifiers: set[str] = set()
+    if results_path.exists():
+        for row in read_csv(results_path):
+            identifiers.update(normalized_identifiers(row.get("pmid"), row.get("doi"), row.get("title")))
+
+    prior_report = latest_prior_markdown_report(today)
+    if prior_report and prior_report.exists():
+        current_title = ""
+        for line in prior_report.read_text(encoding="utf-8").splitlines():
+            if line.startswith("### "):
+                current_title = line.split(". ", 1)[1].strip() if ". " in line else ""
+                identifiers.update(normalized_identifiers(current_title))
+                continue
+            match = REPORT_IDENTIFIER_RE.match(line)
+            if match:
+                value = match.group(2).strip()
+                if value.casefold() != "not available":
+                    identifiers.update(normalized_identifiers(value))
+
+    return identifiers
+
+
 def summarize(article: dict[str, Any]) -> dict[str, str]:
     sections = article.get("abstract_sections", [])
     abstract = article.get("abstract", "")
@@ -368,11 +402,15 @@ def rank_articles(
     seeds: list[dict[str, Any]],
     feedback_rows: list[dict[str, str]],
     config: dict[str, Any],
+    seen_identifiers: set[str] | None = None,
 ) -> list[dict[str, Any]]:
     ignored_ids, liked_feedback, ignored_feedback = feedback_maps(feedback_rows)
     weights = config["ranking_weights"]
+    seen_identifiers = seen_identifiers or set()
     ranked = []
     for article in articles:
+        if any(identifier in seen_identifiers for identifier in article_identifier(article)):
+            continue
         screen = boolean_filter(article, config)
         exact_ignored = any(identifier in ignored_ids for identifier in article_identifier(article))
         if config["feedback"].get("hide_exact_ignored", True) and exact_ignored:
@@ -556,11 +594,12 @@ def main() -> int:
     seeds = seed_embeddings(read_csv(SEED_PATH))
     feedback_rows = read_csv(FEEDBACK_PATH)
     articles = search_pubmed(config["pubmed_query"], args.days, int(config["max_pubmed_results"]))
-    ranked = rank_articles(articles, seeds, feedback_rows, config)
 
     OUTPUT_DIR.mkdir(exist_ok=True)
     REPORT_DIR.mkdir(exist_ok=True)
     results_path = OUTPUT_DIR / "literature_radar_results.csv"
+    seen_identifiers = previous_result_identifiers(date.today(), results_path)
+    ranked = rank_articles(articles, seeds, feedback_rows, config, seen_identifiers=seen_identifiers)
     report_path = REPORT_DIR / f"literature_radar_{date.today().isoformat()}.md"
     write_csv(
         results_path,
@@ -591,6 +630,7 @@ def main() -> int:
     html_path = None if args.skip_html else write_html_report(ranked, config, args.days, top_n)
 
     print(f"PubMed candidates retrieved: {len(articles)}")
+    print(f"Excluded previously seen papers: {len(seen_identifiers)}")
     print(f"Ranked after Boolean filter: {len(ranked)}")
     print(f"Wrote {results_path.relative_to(ROOT)}")
     print(f"Wrote {report_path.relative_to(ROOT)}")
