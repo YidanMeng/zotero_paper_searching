@@ -6,8 +6,8 @@ Create `.env.local` in this folder:
 
 ```bash
 ZOTERO_API_KEY=your_read_only_key
-ZOTERO_USER_ID=6902532
-ZOTERO_COLLECTION_KEY=
+ZOTERO_USER_ID=your_user_id
+ZOTERO_COLLECTION_KEY=your_zotero_collection_id
 ```
 
 Then list your Zotero collections:
