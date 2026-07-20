@@ -21,6 +21,7 @@ import json
 import math
 import re
 import textwrap
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -582,6 +583,81 @@ def write_html_report(ranked: list[dict[str, Any]], config: dict[str, Any], days
     return path
 
 
+def write_failure_artifacts(config: dict[str, Any], days: int, reason: str) -> tuple[Path, Path]:
+    OUTPUT_DIR.mkdir(exist_ok=True)
+    REPORT_DIR.mkdir(exist_ok=True)
+    results_path = OUTPUT_DIR / "literature_radar_results.csv"
+    report_path = REPORT_DIR / f"literature_radar_{date.today().isoformat()}.md"
+    html_path = REPORT_DIR / f"literature_radar_{date.today().isoformat()}.html"
+
+    write_csv(
+        results_path,
+        [],
+        [
+            "radar_score",
+            "profile_score",
+            "seed_similarity",
+            "priority_seed_similarity",
+            "feedback_score",
+            "source",
+            "pmid",
+            "doi",
+            "title",
+            "journal",
+            "publication_date",
+            "authors",
+            "url",
+            "nearest_seed_title",
+            "profile_matches",
+            "objective",
+            "methods",
+            "results",
+            "why_relevant",
+        ],
+    )
+    report_path.write_text(
+        "\n".join(
+            [
+                f"# Literature Radar: {config['profile_name']}",
+                "",
+                f"Generated: {datetime.now(timezone.utc).isoformat(timespec='seconds')}",
+                f"Search window: last {days} days",
+                "",
+                "## Run status",
+                "",
+                "PubMed retrieval failed in this environment, so no new papers were ranked.",
+                f"Reason: {reason}",
+                "",
+                "## Top-ranked papers",
+                "",
+                "No papers matched because candidate retrieval did not complete.",
+                "",
+            ]
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    html_path.write_text(
+        f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Literature Radar</title>
+</head>
+<body>
+  <h1>{html.escape(config['profile_name'])}</h1>
+  <p>Last {days} days</p>
+  <p>PubMed retrieval failed in this environment, so no new papers were ranked.</p>
+  <p>Reason: {html.escape(reason)}</p>
+</body>
+</html>
+""",
+        encoding="utf-8",
+    )
+    return results_path, report_path, html_path
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--days", type=int, default=30)
@@ -593,7 +669,15 @@ def main() -> int:
     top_n = args.top_n or int(config.get("report_top_n", 25))
     seeds = seed_embeddings(read_csv(SEED_PATH))
     feedback_rows = read_csv(FEEDBACK_PATH)
-    articles = search_pubmed(config["pubmed_query"], args.days, int(config["max_pubmed_results"]))
+    try:
+        articles = search_pubmed(config["pubmed_query"], args.days, int(config["max_pubmed_results"]))
+    except urllib.error.URLError as exc:
+        results_path, report_path, html_path = write_failure_artifacts(config, args.days, str(exc.reason))
+        print("PubMed retrieval failed; wrote failure artifacts instead of ranked results.")
+        print(f"Wrote {results_path.relative_to(ROOT)}")
+        print(f"Wrote {report_path.relative_to(ROOT)}")
+        print(f"Wrote {html_path.relative_to(ROOT)}")
+        return 1
 
     OUTPUT_DIR.mkdir(exist_ok=True)
     REPORT_DIR.mkdir(exist_ok=True)
